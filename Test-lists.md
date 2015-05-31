@@ -19,7 +19,7 @@
 1. When you pick a color the correct color is put into the hidden input field.
     * Success: hex code number displays in the hidden field.
     * Failure: the wrong hex code number displays in the hidden field.
-1. Make sure ** Remove ** selection removes the correct color. 
+1. Make sure **Remove** selection removes the correct color. 
     * Success: selection was removed. 
     * Failure: selection remained.
     * Failure: different selection was removed. 

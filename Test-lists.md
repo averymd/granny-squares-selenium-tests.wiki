@@ -14,5 +14,11 @@
     * Success: validation error shows when 11 of higher or <1 is entered. 
     * Problem: site does not accept 1-10.
 
+### Color
+
+1. When you pick a color the correct color is put into the hidden input field.
+    * Success: the correct hex code number displays in the hidden field.
+    * Failure: the wrong hex code number displays in the hidden field.
+
 ## Authenticated
 1. Check that all main navigation pages load

@@ -27,12 +27,12 @@
 **Richness**, **Yarn weight** will be included in Blanket generation later on.
 
 ## Blanket Generation
-1. Run a color square pattern and enter **Generate**.
+1. Run a color square pattern and enter "Generate".
     * Failure: wrong color/s shows in design.
     * Failure: wrong **Richness** in design.
     * Failure: wrong **Yarn Weight** in design.
-    * Failure: wrong number of **Colors per Square** than requested when entered **Generate**.
-    * Success: pattern runs as entered when entered **Generate**.
+    * Failure: wrong number of **Colors per Square** than requested when entered "Generate".
+    * Success: pattern runs as entered when entered "Generate".
 
 ## Authenticated
 1. Check that all main navigation pages load

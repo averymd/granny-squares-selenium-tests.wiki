@@ -34,7 +34,7 @@
     * Failure: wrong number of **Colors per Square** than requested when entered "Generate".
     * Success: pattern runs as entered when you enter "Generate".
 
-## Authenticated (signed in via Facebook)
+## Authenticated ## (signed in via Facebook)
 1. Check that all main navigation pages load
     * Failure: pages would not load.
     * Success: pages loaded correctly

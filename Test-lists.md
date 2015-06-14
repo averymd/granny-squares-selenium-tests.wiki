@@ -45,12 +45,17 @@
 
 ## Authenticated (signed in via Google)
 1. Check that all main navigation pages load
+    * Failure: pages would not load.
+    * Success: pages loaded correctly
     * Failure: OpenID 2.0 for Google Accounts has gone away
 
 ## Authenticated (signed in via Twitter)
 1. Check that all main navigation pages load
     * Failure: pages would not load.
     * Success: pages loaded correctly
-
+    * Success: run Unauthenticated tests with no issues
+    * Success: created (Gamecock twitter) blanket and saved it
+    * Success: additional navigation page was added **Your Blankets** to save patterns. 
+    * Success: used **Contact us** tab to send "test" email. Waiting for confirmation/reply email
 
 

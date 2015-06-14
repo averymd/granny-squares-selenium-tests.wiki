@@ -34,5 +34,11 @@
     * Failure: wrong number of **Colors per Square** than requested when entered "Generate".
     * Success: pattern runs as entered when you enter "Generate".
 
-## Authenticated
+## Authenticated (signed in via Facebook)
 1. Check that all main navigation pages load
+    * Failure: pages would not load.
+    * Success: pages loaded correctly
+    * Success: run Unauthenticated tests with no issues
+    * Success: additional navigation page was added **Your Blankets** to save patterns. 
+    * Success: created (SC Gamecock) blanket and saved it
+    * Success: used **Contact us** tab to send "test" email. Waiting for confirmation/reply email

@@ -16,7 +16,7 @@
 
 ### Color
 
-1. When you pick a color the correct color is put into the hidden input field.
+1. When you pick a color, the chosen color is put into the hidden input field.
     * Success: hex code number displays in the hidden field.
     * Failure: the wrong hex code number displays in the hidden field.
 1. Make sure **Remove** selection removes the correct color. 
@@ -32,7 +32,7 @@
     * Failure: wrong **Richness** in design.
     * Failure: wrong **Yarn Weight** in design.
     * Failure: wrong number of **Colors per Square** than requested when entered "Generate".
-    * Success: pattern runs as entered when entered "Generate".
+    * Success: pattern runs as entered when you enter "Generate".
 
 ## Authenticated
 1. Check that all main navigation pages load
